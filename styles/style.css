@@ -1,0 +1,48 @@
+html {
+    font-size: 10px;
+    font-family: Rubik, sans-serif;
+    background-color: #0B0704;
+}
+
+body {
+    width: 600px;
+    margin: 0 auto;
+    background-color: #E6E1D1;
+    padding: 0 20px 20px 20px;
+    border: 5px solid #673d55;
+}
+
+h1 {
+    font-size: 60px;
+    text-align: center;
+    font-family: 'Faculty Glyphic', serif;
+    color: #C7383C;
+    margin: 0;
+    padding: 20px 0;
+    text-shadow: 3px 3px 5px #673d55;
+}
+
+h2 {
+    font-size: 28px;
+    font-family: Aleo, serif;
+    font-weight: 800;
+    color: #C7383C;
+}
+
+p,
+li {
+    font-size: 16px;
+    line-height: 2;
+    letter-spacing: 1px;
+}
+
+img {
+  display: block;
+  margin: 0 auto;
+  max-width: 100%;
+}
+
+.done {
+  color: darkseagreen;
+  text-decoration: line-through solid black 2px;
+}
